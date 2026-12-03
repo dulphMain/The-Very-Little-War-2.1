@@ -60,7 +60,7 @@ Tout usage du service par l'Utilisateur ayant directement ou indirectement pour 
 Une garantie optimale de la sécurité et de la confidentialité des données transmises n'est pas assurée par le site. Toutefois, le site s'engage à mettre en œuvre tous les moyens nécessaires afin de garantir au mieux la sécurité et la confidentialité des données.
 La responsabilité du site ne peut être engagée en cas de force majeure ou du fait imprévisible et insurmontable d'un tiers.<br><br>
 <?php echo important('ARTICLE 8 : Liens hypertextes'); ?>
-De nombreux liens hypertextes sortants sont présents sur le site, cependant les pages web où mènent ces liens n'engagent en rien la responsabilité de Thev Very Little War qui n'a pas le contrôle de ces liens.
+De nombreux liens hypertextes sortants sont présents sur le site, cependant les pages web où mènent ces liens n'engagent en rien la responsabilité de The Very Little War qui n'a pas le contrôle de ces liens.
 L'Utilisateur s'interdit donc à engager la responsabilité du site concernant le contenu et les ressources relatives à ces liens hypertextes sortants.<br><br>
 <?php echo important('ARTICLE 9 : Évolution du contrat'); ?>
 Le site se réserve à tout moment le droit de modifier les clauses stipulées dans le présent contrat.<br><br>
